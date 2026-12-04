@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support SaraDharma's Rooftop Solar Initiative</title>
+  <meta name="description" content="Support Vishrantam Foundation's 12 kW battery-backed rooftop solar initiative for SaraDharma Senior Living in Halasuru, Bengaluru.">
+  <meta name="theme-color" content="#0b432e">
+  <link rel="canonical" href="https://saradharma.in/solarpower.html">
+  <link rel="stylesheet" href="assets/css/theme.css">
+  <link rel="stylesheet" href="assets/css/common.css">
+  <style>
+    :root {
+      --sp-green: #0b432e;
+      --sp-green-dark: #063522;
+      --sp-green-soft: #eaf2e9;
+      --sp-gold: #c58a22;
+      --sp-gold-light: #ead6a4;
+      --sp-cream: #fbf8ef;
+      --sp-ink: #26372e;
+      --sp-muted: #5b685f;
+    }
+
+    .sp-page {
+      min-height: 100vh;
+      padding: 24px 18px 70px;
+      color: var(--sp-ink);
+      background:
+        radial-gradient(circle at 8% 4%, rgba(197,138,34,.10), transparent 25rem),
+        linear-gradient(180deg, #fdfbf5 0%, var(--sp-cream) 100%);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .sp-shell { width: min(1080px, 100%); margin: 0 auto; }
+    .sp-brand {
+      margin: 8px auto 26px;
+      padding: 10px 16px;
+      text-align: center;
+      background: rgba(255,255,255,.82);
+      border: 1px solid rgba(197,138,34,.26);
+      border-radius: 18px;
+      box-shadow: 0 8px 28px rgba(17,50,34,.06);
+    }
+    .sp-brand img { display: block; width: min(100%, 980px); height: auto; object-fit: contain; margin: 0 auto; }
+    .sp-eyebrow {
+      display: inline-flex; align-items: center; gap: 9px;
+      margin: 0 0 12px; padding: 7px 13px;
+      border: 1px solid var(--sp-gold-light); border-radius: 999px;
+      color: var(--sp-green); background: #fffaf0;
+      font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
+    }
+    .sp-eyebrow::before, .sp-eyebrow::after { content: "✦"; color: var(--sp-gold); font-size: 11px; }
+    .sp-intro { padding: 36px clamp(20px, 5vw, 56px) 30px; text-align: center; }
+    .sp-intro h1 {
+      max-width: 850px; margin: 0 auto 15px;
+      color: var(--sp-green); font: 700 clamp(30px, 4.3vw, 46px)/1.16 Georgia, "Times New Roman", serif;
+    }
+    .sp-intro .sp-lead { max-width: 875px; margin: 0 auto; color: var(--sp-muted); font-size: clamp(16px, 2vw, 18px); line-height: 1.8; }
+    .sp-system {
+      display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 14px;
+      margin: 20px auto 32px; max-width: 840px;
+    }
+    .sp-system-item {
+      padding: 15px 12px; text-align: center; border: 1px solid #e6d5ac;
+      border-radius: 14px; background: rgba(255,255,255,.78);
+    }
+    .sp-system-item strong { display: block; color: var(--sp-green); font: 700 22px Georgia, "Times New Roman", serif; }
+    .sp-system-item span { display: block; margin-top: 4px; color: var(--sp-muted); font-size: 13px; }
+    .sp-rule { width: 150px; height: 2px; margin: 0 auto 26px; background: linear-gradient(90deg, transparent, var(--sp-gold), transparent); }
+
+    .sp-donate {
+      max-width: 900px; margin: 0 auto 34px; padding: clamp(24px, 4vw, 38px);
+      text-align: center; background: #fff; border: 1px solid #e7d7b3;
+      border-radius: 22px; box-shadow: 0 14px 40px rgba(16,54,35,.08);
+    }
+    .sp-donate h2 { margin: 0 0 10px; color: var(--sp-green); font: 700 clamp(26px, 3.5vw, 34px)/1.2 Georgia, "Times New Roman", serif; }
+    .sp-donate p { max-width: 740px; margin: 0 auto 18px; color: var(--sp-muted); font-size: 16px; line-height: 1.75; }
+    .sp-upi-label { margin: 0 auto 12px; color: var(--sp-green); font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    .sp-upi-frame {
+      display: inline-block; width: min(100%, 420px); padding: 9px;
+      background: #fff; border: 1px solid #e8dfcb; border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,.10);
+    }
+    .sp-upi-frame img { display: block; width: 100%; height: auto; border-radius: 9px; }
+    .sp-upi-id {
+      display: table; margin: 15px auto 0; padding: 9px 16px;
+      border-radius: 999px; color: var(--sp-green); background: var(--sp-green-soft);
+      font-size: 15px; font-weight: 800; letter-spacing: .02em;
+    }
+    .sp-scan-note { margin: 10px auto 0 !important; font-size: 13px !important; }
+
+    .sp-benefits {
+      max-width: 950px; margin: 0 auto 34px; padding: 20px;
+      border-radius: 20px; border: 1px solid #e8d9b8; background: #fffdf7;
+      box-shadow: 0 10px 28px rgba(16,54,35,.06);
+    }
+    .sp-benefits img { display: block; width: 100%; height: auto; margin: 0 auto; }
+    .sp-benefits img + img { margin-top: 8px; }
+    .sp-more {
+      max-width: 900px; margin: 0 auto; padding: 28px 24px;
+      text-align: center; color: #fff; background: linear-gradient(135deg, var(--sp-green), var(--sp-green-dark));
+      border: 1px solid #b88b36; border-radius: 18px;
+    }
+    .sp-more h2 { margin: 0 0 9px; color: #f3d58d; font: 700 26px Georgia, "Times New Roman", serif; }
+    .sp-more p { margin: 7px 0; color: #f7f4e9; line-height: 1.7; }
+    .sp-more a { color: #ffe6a8; font-weight: 700; text-underline-offset: 3px; }
+    .sp-more a:hover { color: #fff; }
+    .sp-footer-note { margin-top: 18px; color: #6c786e; font-size: 12px; text-align: center; }
+
+    @media (max-width: 680px) {
+      .sp-page { padding: 15px 11px 42px; }
+      .sp-brand { margin: 3px auto 18px; padding: 7px; border-radius: 13px; }
+      .sp-brand img { max-height: none; }
+      .sp-intro { padding: 22px 8px 18px; }
+      .sp-system { gap: 8px; margin: 18px auto 24px; }
+      .sp-system-item { padding: 12px 6px; }
+      .sp-system-item strong { font-size: 18px; }
+      .sp-system-item span { font-size: 11px; line-height: 1.35; }
+      .sp-donate { padding: 22px 14px; border-radius: 17px; }
+      .sp-upi-frame { width: min(100%, 380px); }
+      .sp-benefits { padding: 9px; border-radius: 14px; }
+      .sp-more { padding: 24px 15px; }
+    }
+    @media (max-width: 370px) {
+      .sp-system { grid-template-columns: 1fr; max-width: 260px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="navigation"></div>
+
+  <main class="sp-page">
+    <div class="sp-shell">
+      <div class="sp-brand">
+        <img src="assets/images/solarpower/saradharma-brand-lockup.png"
+             alt="SaraDharma — A Residential Wellness Community for Senior Citizens in the Heart of Bengaluru">
+      </div>
+
+      <section class="sp-intro" aria-labelledby="sp-title">
+        <div class="sp-eyebrow">SaraDharma Green Initiative</div>
+        <h1 id="sp-title">A Greener, Brighter Tomorrow for Our Residents</h1>
+        <p class="sp-lead">
+          SaraDharma is a non-profit old age home registered as <strong>Vishrantam Foundation</strong>.
+          This Senior Living facility is located in the Central Business District at Halasuru, Bengaluru.
+          As part of its Green Initiative, the Foundation is seeking to set up a
+          <strong>12 kW battery-backed rooftop solar system</strong> for the well-being of its senior citizens.
+        </p>
+
+        <div class="sp-system" aria-label="Solar project details">
+          <div class="sp-system-item"><strong>12 kW</strong><span>Rooftop solar system</span></div>
+          <div class="sp-system-item"><strong>Battery-backed</strong><span>Reliable stored energy</span></div>
+          <div class="sp-system-item"><strong>Green Initiative</strong><span>A more sustainable community</span></div>
+        </div>
+        <div class="sp-rule"></div>
+      </section>
+
+      <section class="sp-donate" aria-labelledby="sp-donate-title">
+        <h2 id="sp-donate-title">Support the Solar Initiative</h2>
+        <p>
+          Your generous donation towards installing this system at the earliest will go a long way
+          in meeting the needs of our residents. You may pay directly to the Foundation using UPI.
+        </p>
+        <div class="sp-upi-label">Scan the QR code to donate</div>
+        <div class="sp-upi-frame">
+          <img src="assets/images/solarpower/vishrantam-upi-card.jpg"
+               alt="Karnataka Bank UPI payment QR code for Vishrantam Foundation">
+        </div>
+        <div class="sp-upi-id">UPI ID: vishrantam@kbl</div>
+        <p class="sp-scan-note">Supports payment from UPI-enabled apps.</p>
+      </section>
+
+      <section class="sp-benefits" aria-label="Tax benefit and impact of your support">
+        <img src="assets/images/solarpower/tax-benefit-80g.png"
+             alt="Tax benefit: sponsorship amounts are eligible for benefits under Section 80G of the Indian Income Tax Act">
+        <img src="assets/images/solarpower/support-impact.png"
+             alt="Your support, their better tomorrow: enhances quality of life, promotes dignity, health and happiness, builds a caring community, and creates a lasting legacy of kindness">
+      </section>
+
+      <section class="sp-more" aria-labelledby="sp-more-title">
+        <h2 id="sp-more-title">Every Contribution Makes a Difference</h2>
+        <p>For more details on SaraDharma Senior Living, visit
+          <a href="https://saradharma.in" target="_blank" rel="noopener noreferrer">saradharma.in</a>.
+        </p>
+        <p>You can contact us through our
+          <a href="https://saradharma.in/contact.html" target="_blank" rel="noopener noreferrer">Contact page</a>.
+        </p>
+      </section>
+
+      <p class="sp-footer-note">Vishrantam Foundation · Halasuru, Bengaluru</p>
+    </div>
+  </main>
+
+  <div id="footer"></div>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
