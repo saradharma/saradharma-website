@@ -196,6 +196,38 @@ const navigation = `
         </li>
         <li>
 
+            <a href="Wellness_Partner.html">
+
+                Wellness Partners
+
+            </a>
+
+        </li>
+        <li>
+
+            <a href="Spiritual_Partner.html">
+
+                Spiritual Partners
+
+            </a>
+
+        </li>
+        
+
+
+
+
+
+
+
+
+
+
+
+
+        
+        <li>
+
             <a href="PartnerInputForm.html">
 
                 Partner Input Form
